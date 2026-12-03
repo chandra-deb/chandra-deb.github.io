@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 445" role="img" aria-labelledby="title desc">
+<title id="title">Campusly group chat architecture</title>
+<desc id="desc">Go Messaging passes a mention job to the AI Agent. The agent asks FastAPI for live facts and returns a completed reply to Go.</desc>
+<defs>
+  <linearGradient id="stone" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f7f4ed"/><stop offset=".52" stop-color="#e4e7e4"/><stop offset="1" stop-color="#f4ede1"/></linearGradient>
+  <linearGradient id="ink" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#173632"/><stop offset="1" stop-color="#34504b"/></linearGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".013 .052" numOctaves="4" seed="21"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <filter id="vein" x="-10%" y="-30%" width="120%" height="160%">
+    <feTurbulence type="turbulence" baseFrequency=".014" numOctaves="3" seed="11" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="43" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="1"/>
+  </filter>
+  <clipPath id="edge"><rect width="1000" height="445" rx="24"/></clipPath>
+  <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1l10 5-10 5 2-5z" fill="#38534d"/></marker>
+</defs>
+<g clip-path="url(#edge)">
+  <rect width="1000" height="445" fill="url(#stone)"/>
+  <rect width="1000" height="445" fill="#a2aca8" opacity=".14" filter="url(#grain)"/>
+  <g fill="none" filter="url(#vein)">
+    <path d="M-40 35C104 7 141 77 249 59S408 101 475 77 565 58 672 110 805 70 1075 130" stroke="#91aaa3" stroke-width="19" opacity=".28"/>
+    <path d="M-40 35C104 7 141 77 249 59S408 101 475 77 565 58 672 110 805 70 1075 130" stroke="#80948e" stroke-width="2" opacity=".46"/>
+    <path d="M-30 315C78 285 200 385 325 353S437 377 565 342 782 383 1090 295" stroke="#778f89" stroke-width="12" opacity=".24"/>
+    <path d="M-30 337C78 281 205 399 338 370S477 412 579 353 792 397 1080 311" stroke="#a18964" stroke-width="2" opacity=".52"/>
+    <path d="M-20 389C165 327 211 457 421 407S521 438 665 377 814 393 1040 367" stroke="#fff7ea" stroke-width="15" opacity=".75"/>
+  </g>
+  <rect x="30" y="30" width="940" height="385" rx="16" fill="none" stroke="#405e55" stroke-opacity=".3"/>
+  <text x="500" y="122" text-anchor="middle" fill="#34564c" font-family="system-ui,sans-serif" font-size="17" font-weight="700" letter-spacing="5">CAMPUSLY · ARCHITECTURE NOTES</text>
+  <g font-family="system-ui,sans-serif" text-anchor="middle">
+    <rect x="78" y="173" width="246" height="105" rx="15" fill="#fbfaf5" stroke="#a4b5ac"/>
+    <rect x="377" y="173" width="246" height="105" rx="15" fill="url(#ink)"/>
+    <rect x="676" y="173" width="246" height="105" rx="15" fill="#fbfaf5" stroke="#a4b5ac"/>
+    <g font-size="27" font-weight="700"><text x="201" y="218" fill="#1d3f36">Go Messaging</text><text x="500" y="218" fill="#f8f4e7">AI Agent</text><text x="799" y="218" fill="#1d3f36">FastAPI Core</text></g>
+    <g font-size="18"><text x="201" y="251" fill="#466057">Owns the room</text><text x="500" y="251" fill="#dfe9db">Handles the reply</text><text x="799" y="251" fill="#466057">Owns live rules</text></g>
+    <path d="M337 226h27M637 226h26" stroke="#38534d" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <text x="500" y="336" font-family="Georgia,serif" font-size="23" fill="#34564c" font-style="italic">One mention. One finished reply.</text>
+  </g>
+</g>
+</svg>
