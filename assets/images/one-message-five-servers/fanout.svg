@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="370" viewBox="0 0 640 370" role="img" aria-labelledby="title desc">
+<title id="title">One saved message, two delivery hops</title>
+<desc id="desc">The sender's gateway saves one message and publishes a room event. Five interested gateways receive it. Two gateways are shown delivering to a phone and a laptop; gateways without listeners are not notified.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#315571"/></marker></defs>
+<rect width="640" height="370" rx="22" fill="#f1f5f9"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#172438">
+<text x="320" y="33" font-size="23" font-weight="700">One saved message, two delivery hops</text>
+<g fill="white" stroke="#9bb2c3" stroke-width="2">
+<rect x="170" y="48" width="300" height="45" rx="10"/><rect x="170" y="119" width="300" height="45" rx="10"/>
+<rect x="37" y="206" width="170" height="43" rx="10"/><rect x="235" y="206" width="170" height="43" rx="10"/><rect x="433" y="206" width="170" height="43" rx="10"/>
+<rect x="37" y="292" width="170" height="39" rx="10"/><rect x="235" y="292" width="170" height="39" rx="10"/>
+</g>
+<g stroke="#315571" stroke-width="2" fill="none" marker-end="url(#arrow)">
+<path d="M320 93v23"/><path d="M320 164v39"/><path d="M300 164v18H122v21"/><path d="M340 164v18H518v21"/><path d="M122 250v39"/><path d="M320 250v39"/>
+</g>
+<g font-size="17"><text x="320" y="77">Sender’s gateway saves once</text><text x="320" y="148">Pub/Sub: workshop group</text><text x="122" y="233">Gateway B</text><text x="320" y="233">Gateway C</text><text x="518" y="233">3 other gateways</text>
+<text x="122" y="317">Mina’s phone</text><text x="320" y="317">Mina’s laptop</text></g>
+<g font-size="14" fill="#34536b"><text x="179" y="274">WebSocket</text><text x="377" y="274">WebSocket</text><text x="518" y="274">Their own devices</text><text x="320" y="352">Gateways without listeners don’t subscribe to this topic.</text></g>
+</g>
+</svg>
